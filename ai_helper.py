@@ -5,7 +5,7 @@ import os
 # 🔑 CONFIGURE GEMINI API KEY
 # ==========================================
 # Replace the string below with your actual API key from Google AI Studio
-genai.configure(api_key="AIzaSyAGJQT8EBObrEunW6BNfmlk1utj3t2DS-o")
+genai.configure(api_key="AIzaSyAA1Opn_zmqb2rFCng_Od6KrXdJYe-mI54")
 
 def get_medicine_suggestions(disease, symptoms):
     """
@@ -13,7 +13,7 @@ def get_medicine_suggestions(disease, symptoms):
     Returns an HTML formatted string.
     """
     try:
-        # Using 'gemini-1.5-flash' for speed. You can also use 'gemini-pro'.
+        # Using 'gemini-2.5-flash' for speed. You can also use 'gemini-pro'.
         model = genai.GenerativeModel('gemini-2.5-flash-lite')
         
         # The prompt guides the AI to give safe, formatted output
